@@ -75,8 +75,9 @@ async function init() {
   log(`ready: ${W.meta.pack} v${W.meta.version}, ${Object.keys(W.items).length} items, data from ${LOCAL_DIR || WIKI_URL}`);
 }
 const PROTOCOL = '2025-06-18';
-const SERVER = { name: 'integrated-boogaloo-wiki', version: '1.1.0' };
+const SERVER = { name: 'integrated-boogaloo-wiki', version: '1.2.0' };
 const plain = (s) => IB.plain(s || '').trim();
+const wikiLink = (key) => `\nWiki page: ${WIKI_URL}${IB.href(key)}`;
 const src = { dump: 'in-game dump', kubejs: 'pack KubeJS script', 'kubejs-data': 'pack datapack', jar: 'mod default' };
 
 // ---------------- helpers ----------------
@@ -189,6 +190,7 @@ const TOOLS = [
         out.push(`\n## Used in ${r.used_in.length} recipes\nMakes: ${list(outs, 20)}\n(use get_recipes with mode "use" for details)`);
       }
       if (r.archive) out.push(`\n## Archive\n${r.archive.map((e) => `- ${name('entry:' + e)} (id ${e})`).join('\n')}`);
+      out.push(wikiLink('item:' + id));
       return out.join('\n');
     },
   },
@@ -222,6 +224,7 @@ const TOOLS = [
       const tasks = [...new Set([...(r.task_kill || []), ...(r.featured_in_task || [])])];
       if (tasks.length) out.push(`AntOS tasks: ${tasks.map((t) => `${name('task:' + t)} (${t})`).join('; ')}`);
       if (r.archive) out.push(`Archive: ${r.archive.map((e) => `${name('entry:' + e)} (${e})`).join('; ')}`);
+      out.push(wikiLink('mob:' + id));
       return out.join('\n');
     },
   },
@@ -250,6 +253,7 @@ const TOOLS = [
       if (unl.length) out.push(`\n## Unlocks\n${unl.map((x) => `- ${name('task:' + x)}`).join('\n')}`);
       const chain = IB.taskOrder(IB.taskChain(id));
       if (chain.length) out.push(`\n## Path from start (${chain.length} tasks, in order)\n${chain.map((x, i) => `${i + 1}. ${name('task:' + x)}`).join('\n')}`);
+      out.push(wikiLink('task:' + id));
       return out.join('\n');
     },
   },
