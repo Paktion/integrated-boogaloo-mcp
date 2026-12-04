@@ -75,7 +75,7 @@ It listens on `http://127.0.0.1:8787/mcp` (set `HOST=0.0.0.0` to listen on all i
 
 - **Integrated Boogaloo** is made by **CraisinLord**. Get it on [CurseForge](https://www.curseforge.com/minecraft/modpacks/integrated-boogaloo).
 - All mods in the pack belong to their authors; see the [wiki's credits page](https://integrated-boogaloo-wiki.pages.dev/#/credits) for the full list with links and licenses.
-- This MCP server and the wiki are made and maintained by **Athin Shetty** (in-game: `oinkysnortypiggy`). I started the wiki because the pack has a lot of information to keep track of, and a friend and I are doing a playthrough of it together.
+- This MCP server and the wiki are made and maintained by **Paktion**. I started the wiki because the pack has a lot of information to keep track of, and a friend and I are doing a playthrough of it together.
 
 ## License
 

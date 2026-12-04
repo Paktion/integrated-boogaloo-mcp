@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Integrated Boogaloo Wiki — MCP server (unofficial fan project, maintained by Athin Shetty).
+/* Integrated Boogaloo Wiki — MCP server (unofficial fan project, made and maintained by Paktion).
    Gives AI agents the same pack data the wiki shows: search, items + recipes + sources, mobs,
    AntOS tasks with their prerequisite paths, archive entries and guides.
 

@@ -2,7 +2,7 @@
   "name": "integrated-boogaloo-mcp",
   "version": "1.2.0",
   "description": "Unofficial MCP server for the Integrated Boogaloo Minecraft modpack: items, the pack's own recipes, mobs, AntOS tasks, archive and guides for AI agents.",
-  "author": "Athin Shetty",
+  "author": "Paktion",
   "license": "MIT",
   "bin": { "integrated-boogaloo-mcp": "server.js" },
   "main": "server.js",
