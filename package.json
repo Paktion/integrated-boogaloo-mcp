@@ -1,0 +1,14 @@
+{
+  "name": "integrated-boogaloo-mcp",
+  "version": "1.1.0",
+  "description": "Unofficial MCP server for the Integrated Boogaloo Minecraft modpack: items, the pack's own recipes, mobs, AntOS tasks, archive and guides for AI agents.",
+  "author": "Athin Shetty",
+  "license": "MIT",
+  "bin": { "integrated-boogaloo-mcp": "server.js" },
+  "main": "server.js",
+  "files": ["server.js", "lib/", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/Paktion/integrated-boogaloo-mcp.git" },
+  "homepage": "https://integrated-boogaloo-wiki.pages.dev",
+  "keywords": ["mcp", "model-context-protocol", "minecraft", "modpack", "integrated-boogaloo", "wiki"]
+}
